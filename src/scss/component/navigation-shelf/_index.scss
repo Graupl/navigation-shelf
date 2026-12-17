@@ -369,10 +369,6 @@
     #{defaults.$navigation-shelf-lock-toggle-selector-base}#{defaults.$navigation-shelf-lock-toggle-selector},
     #{defaults.$navigation-shelf-hover-toggle-selector-base}#{defaults.$navigation-shelf-hover-toggle-selector} {
       @include button-mixins.apply-theme;
-      @include icon-mixins.bind(
-        $navigation-shelf-button-color,
-        $navigation-shelf-button-color-states
-      );
 
       border-color: $navigation-shelf-button-border-color;
       background: $navigation-shelf-button-background;
