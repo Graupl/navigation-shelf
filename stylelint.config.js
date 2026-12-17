@@ -5,6 +5,7 @@ const config = {
     "stylelint-config-property-sort-order-smacss",
   ],
   plugins: ["stylelint-prettier"],
+  ignoreFiles: ["vendor/**/*.scss"],
   overrides: [
     {
       files: ["src/scss/component/navigation-shelf/_index.scss"],
