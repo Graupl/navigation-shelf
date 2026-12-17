@@ -78,9 +78,9 @@
     "test:run": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@accessible-ecosystem/core": "^1.0.0-beta.14",
-    "@graupl/core": "^1.0.0-beta.62",
-    "@graupl/icons": "^1.0.0-beta.60"
+    "@accessible-ecosystem/core": "^1.0.0",
+    "@graupl/core": "^1.0.0-beta.63",
+    "@graupl/icons": "^1.0.0-beta.61"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.3.0",
